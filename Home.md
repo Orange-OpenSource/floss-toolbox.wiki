@@ -13,4 +13,7 @@ And unit tests have not been implemented yet.
 
 So... be nice :)
 
-You can find here the [a small introduction](https://github.com/Orange-OpenSource/floss-toolbox/wiki/Project-introduction) with details about environment. This wiki provides also details about ["digging" features](https://github.com/Orange-OpenSource/floss-toolbox/wiki/Dig,-dive-and-look-inside-files-and-git-history), and ["more common" features](https://github.com/Orange-OpenSource/floss-toolbox/wiki/Play-with-Github-REST-API-(using-Octokit)) using GitHub API or [GitHub CLI](https://github.com/Orange-OpenSource/floss-toolbox/wiki/Play-with-Github-CLI-(using-GH)).
+You can find here the [a small introduction](https://github.com/Orange-OpenSource/floss-toolbox/wiki/Project-introduction) with details about environment. 
+This wiki provides also details about ["digging" features](https://github.com/Orange-OpenSource/floss-toolbox/wiki/Dig,-dive-and-look-inside-files-and-git-history), 
+and ["more common" features](https://github.com/Orange-OpenSource/floss-toolbox/wiki/Play-with-Github-REST-API-(using-Octokit)) using GitHub API 
+or [GitHub CLI](https://github.com/Orange-OpenSource/floss-toolbox/wiki/Play-with-Github-CLI-(using-GH)).
